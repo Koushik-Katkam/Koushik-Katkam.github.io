@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Koushik Katkam — Applied AI, Systems &amp; Full-Stack Engineering</title>
+  <meta name="description" content="Engineering portfolio of Koushik Katkam: Applied AI, Rust/Python systems, cybersecurity, geospatial navigation, and open-source contributions." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand mono" href="#top">koushik-katkam.github.io</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#systems">Systems</a>
+        <a href="#opensource">Open Source</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#connect">Connect</a>
+      </nav>
+      <button id="theme-toggle" class="theme-btn mono" type="button" aria-label="Toggle dark and light theme">
+        Theme: Dark
+      </button>
+    </div>
+  </header>
+
+  <main id="top" class="wrap">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="kicker mono">B.TECH DATA SCIENCE @ KUCET · FOSSASIA MEMBER</p>
+        <h1>Koushik Katkam</h1>
+        <p class="subtitle">
+          Applied AI, Systems &amp; Full-Stack Engineer building verifiable computer vision,
+          AST-guarded data governance, zero-telemetry navigation, and cloud-native verification tooling.
+        </p>
+        <div class="stack-pills mono">
+          <span>Python 3.12</span>
+          <span>Rust / PyO3</span>
+          <span>TypeScript</span>
+          <span>Flutter</span>
+          <span>Kotlin</span>
+          <span>Go</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn primary mono" href="https://github.com/Koushik-Katkam" target="_blank" rel="noopener">GitHub Profile</a>
+          <a class="btn mono" href="https://linkedin.com/in/koushik-katkam" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn mono" href="#systems">Explore 14 Systems</a>
+        </div>
+      </div>
+
+      <div class="globe-panel" aria-label="Interactive 3D telemetry globe — drag horizontally to rotate">
+        <canvas id="globe" width="520" height="420"></canvas>
+        <div class="globe-meta mono">
+          <span id="live-status">Syncing live GitHub telemetry...</span>
+          <span>Drag globe to rotate</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="metrics" aria-label="Verified GitHub telemetry">
+      <div class="metric-card">
+        <span class="metric-val" id="m-repos">18</span>
+        <span class="metric-lbl mono">PUBLIC REPOS</span>
+      </div>
+      <div class="metric-card">
+        <span class="metric-val" id="m-merged">27</span>
+        <span class="metric-lbl mono">MERGED UPSTREAM PRS</span>
+      </div>
+      <div class="metric-card">
+        <span class="metric-val" id="m-open">12</span>
+        <span class="metric-lbl mono">OPEN UPSTREAM PRS</span>
+      </div>
+      <div class="metric-card">
+        <span class="metric-val">FOSSASIA</span>
+        <span class="metric-lbl mono">ORG &amp; CODEHEAT TEAM</span>
+      </div>
+    </section>
+
+    <section id="systems" class="section">
+      <div class="section-head">
+        <div>
+          <p class="kicker mono">PORTFOLIO · VERIFIED REPOSITORIES</p>
+          <h2>Engineered Systems</h2>
+        </div>
+        <div class="filters mono" role="tablist" aria-label="Filter projects by domain">
+          <button class="filter-btn active" data-filter="all" type="button">All (14)</button>
+          <button class="filter-btn" data-filter="ai" type="button">AI &amp; Data</button>
+          <button class="filter-btn" data-filter="security" type="button">Security &amp; Safety</button>
+          <button class="filter-btn" data-filter="mobile" type="button">Mobile &amp; Web</button>
+        </div>
+      </div>
+      <div class="search-row">
+        <input id="project-search" class="search-input mono" type="search" placeholder="Filter by stack, architecture, or project name (e.g. Rust, PyTorch, Flutter)..." aria-label="Search projects" />
+      </div>
+      <div id="projects-grid" class="projects-grid"></div>
+    </section>
+
+    <section id="opensource" class="section">
+      <p class="kicker mono">UPSTREAM CONTRIBUTIONS</p>
+      <h2>FOSSASIA &amp; Agentic Awesome Skills</h2>
+      <div class="oss-grid">
+        <article class="oss-card">
+          <div class="oss-top mono">
+            <span>FOSSASIA</span>
+            <span>MEMBER · CODEHEAT</span>
+          </div>
+          <h3>Active Open Pull Requests (3)</h3>
+          <ul>
+            <li><a href="https://github.com/fossasia/voxbento/pull/1467" target="_blank" rel="noopener">fossasia/voxbento#1467</a> — Keep positive subtitle cue duration after ms rounding</li>
+            <li><a href="https://github.com/fossasia/voxbento/pull/1463" target="_blank" rel="noopener">fossasia/voxbento#1463</a> — Restart transcription worker on portal live rejoin</li>
+            <li><a href="https://github.com/fossasia/badgemagic-go/pull/6" target="_blank" rel="noopener">fossasia/badgemagic-go#6</a> — Sample SetImage pixels relative to bounds.Min (Go)</li>
+          </ul>
+        </article>
+        <article class="oss-card">
+          <div class="oss-top mono">
+            <span>sickn33/agentic-awesome-skills</span>
+            <span>27 MERGED · 9 OPEN</span>
+          </div>
+          <h3>29 Original Skills + 5 Corrections Merged</h3>
+          <p class="oss-desc">
+            Includes HTTP conditional/cache validation (#2782), Git source-release integrity (#2707), ONNX opsets, WebAssembly WIT, NetCDF/GeoParquet/STAC/Iceberg/Avro audits, Kubernetes/OCI/Prometheus/Terraform checks, and UI/UX engineering skills.
+          </p>
+          <a class="mono inline-link" href="https://github.com/sickn33/agentic-awesome-skills/discussions/2708" target="_blank" rel="noopener">View Discussion #2708 &amp; open wave (#2833-#2841)</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="architecture" class="section">
+      <p class="kicker mono">ENGINEERING PRINCIPLES</p>
+      <h2>Evidence-First Boundaries</h2>
+      <div class="principles-grid">
+        <div class="principle">
+          <h3>Evidence Over Assumptions</h3>
+          <p>Computer vision and ML modules act strictly as evidence producers or research prototypes with explicit calibration and abstention states (`INCONCLUSIVE` / `UNAVAILABLE`).</p>
+        </div>
+        <div class="principle">
+          <h3>Security by Design</h3>
+          <p>AST-level read-only SQLGuard boundaries in Rust/PyO3 + Python, pinned-IP SSRF defenses, default-deny RBAC, and AES-256-GCM device-local vaults.</p>
+        </div>
+        <div class="principle">
+          <h3>Privacy &amp; Zero Telemetry</h3>
+          <p>Local-first SQLite stores, ephemeral frame wiping, cryptographic receipt hashes, and zero third-party analytics SDKs in pedestrian and campus workflows.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="connect" class="section">
+      <p class="kicker mono">LINKS &amp; PROFILES</p>
+      <h2>Connect</h2>
+      <div class="connect-links mono">
+        <a href="https://github.com/Koushik-Katkam" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/in/koushik-katkam" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://huggingface.co/Koushik-Katkam" target="_blank" rel="noopener">Hugging Face</a>
+        <a href="https://orcid.org/0009-0000-8084-557X" target="_blank" rel="noopener">ORCID</a>
+        <a href="https://me.developers.google.com/u/koushik-katkam" target="_blank" rel="noopener">Google Developer Profile</a>
+        <a href="https://www.skills.google/public_profiles/93f9bd7b-1868-4d4a-b5f7-b30fda368712" target="_blank" rel="noopener">Google Skills</a>
+        <a href="https://www.commudle.com/users/Koushikkatkam" target="_blank" rel="noopener">Commudle</a>
+        <a href="mailto:koushikkatkam@gmail.com">Email</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap mono">
+    <span>Koushik Katkam · Warangal / Hyderabad, India</span>
+    <a href="https://github.com/Koushik-Katkam/Koushik-Katkam.github.io" target="_blank" rel="noopener">Portfolio Source</a>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
